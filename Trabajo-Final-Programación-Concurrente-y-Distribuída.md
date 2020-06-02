@@ -19,6 +19,6 @@ Criterios de Aceptación
 
 |Historia de Usuario (HU03)|
 -|
-Como usuario quiero acceder a una aplicación que me permita registrar datos de manera que exista la certeza de que dichos datos son confiables para poder contar con un historial incorregible y de confianza.
+Como usuario quiero acceder a una aplicación que me permita registrar datos de manera que exista la certeza de que dichos datos son confiables para poder contar con un historial inmutable y de confianza.
 Criterios de Aceptación
 -|
