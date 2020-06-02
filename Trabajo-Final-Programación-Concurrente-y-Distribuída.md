@@ -1,8 +1,7 @@
 ## Bienvenido a la wiki del trabajo final de Programación Concurrente y Distribuída.
 1. Introducción
 
-La finalidad de este trabajo consiste en implementar una aplicación de Blockchain y Machine Learning para la toma de decisiones en los tiempos de pandemia que nos acontecen, debido a la información poco confiable y los modelos de análisis anticuados que hay actualmente. Para ello, necesitamos desarrollar una aplicación que tenga la sufiente capacidad predictiva y analítica para ayudarnos a evaluar el estado de una persona.
-
+La finalidad de este trabajo consiste en implementar una aplicación de Blockchain y Machine Learning para la toma de decisiones en los tiempos de pandemia que nos acontecen, debido a la información poco confiable y los modelos de análisis anticuados que hay actualmente. Para ello, necesitamos desarrollar una aplicación que tenga la sufiente capacidad predictiva y analítica para ayudarnos a evaluar el estado de las personas y el riesgo que podrían correr.
 2. Historias de Usuario
 
 |Historia de Usuario (HU01)|
